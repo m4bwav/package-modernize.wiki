@@ -1,4 +1,4 @@
-You need the **GitHub CLI** (`gh`), signed in as you. The survey and cleanup scripts read the repository's settings, branches, issues, pull requests, webhooks and Dependabot alerts through it, and `watch-run.sh` follows workflow runs. It reads only the names of Actions secrets, never their values.
+You need the **GitHub CLI** (`gh`), signed in as you. The survey and cleanup scripts read the repository's settings, branches, issues, pull requests, webhooks and Dependabot alerts, and who can push (people, deploy keys, self-hosted runners) through it, and `watch-run.sh` follows workflow runs. It reads only the names of Actions secrets, never their values.
 
 ## Do you already have it?
 

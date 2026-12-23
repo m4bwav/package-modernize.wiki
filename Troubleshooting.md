@@ -14,7 +14,8 @@ Errors a missing or wrong prerequisite gives, and their fixes.
 ## Python and Node
 
 - **`python` or `node` not found.** See [Install Python](Install-Python) or [Install Node](Install-Node). On macOS and Linux, use `python3`.
-- **`No module named 'PIL'` from `make-icon.py`.** Run `python -m pip install pillow`. The other scripts need no packages.
+- **`make-icon.py: Pillow is missing in ...`** (a traceback with `No module named 'PIL'` up to 1.0.2). Run `python -m pip install pillow` with the Python the message names. The other scripts need no packages.
+- **`cannot read the Dependabot alerts` from `post-merge-cleanup.sh`.** GitHub refused the request, most often because the alerts are switched off for the repository. The script stops there, because it closes old bot pull requests only when no alert is open. Switch the alerts on with the `gh api` command it prints and run it again after the first scan. Up to 1.0.2 it counted a refused request as zero alerts and went on.
 
 ## .NET
 
